@@ -29,18 +29,3 @@ EIP-1167 minimal proxies, sequential rule chains, configurable failsafes (Solidi
 ## Principles
 
 receipts over claims · boring reliability · small and shipped
-
----
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-view.svg" />
-  <img src="profile-3d-contrib/profile-green-animate.svg" alt="3D contribution graph — a year of building, rendered nightly" />
-</picture>
-
-<br/>
-
-<sub>a year of building, rendered nightly by <a href="https://github.com/yoshi389111/github-profile-3d-contrib">github-profile-3d-contrib</a></sub>
-
-</div>
